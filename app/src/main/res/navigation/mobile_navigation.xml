@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.hack.nemi.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/nav_nemi_config"
+        android:name="com.hack.nemi.ui.config.NemiConfigFragment"
+        android:label="Configuremos a Nemi"
+        tools:layout="@layout/fragment_nemi_config" />
+
+    <fragment
+        android:id="@+id/nav_nemi_security"
+        android:name="com.hack.nemi.ui.security.NemiSecurityFragment"
+        android:label="Seguridad"
+        tools:layout="@layout/fragment_nemi_security" />
+
+    <fragment
+        android:id="@+id/nav_welcome_back"
+        android:name="com.hack.nemi.ui.welcome.WelcomeBackFragment"
+        android:label="Bienvenida"
+        tools:layout="@layout/fragment_welcome_back" />
+
+    <fragment
+        android:id="@+id/nav_gallery"
+        android:name="com.hack.nemi.ui.gallery.GalleryFragment"
+        android:label="@string/menu_gallery"
+        tools:layout="@layout/fragment_gallery" />
+
+    <fragment
+        android:id="@+id/nav_slideshow"
+        android:name="com.hack.nemi.ui.slideshow.SlideshowFragment"
+        android:label="@string/menu_slideshow"
+        tools:layout="@layout/fragment_slideshow" />
+
+    <fragment
+        android:id="@+id/nav_alerts"
+        android:name="com.hack.nemi.ui.alerts.AlertsFragment"
+        android:label="@string/menu_alerts"
+        tools:layout="@layout/fragment_alerts" />
+</navigation>

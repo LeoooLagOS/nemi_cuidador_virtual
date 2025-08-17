@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.NemiSecurityFragment">
+
+    <TextView
+        android:id="@+id/text_title_security"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CONFIGUREMOS A NEMI"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="32dp"/>
+
+    <TextView
+        android:id="@+id/text_security_question"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="¿QUÉ NIVEL DE SEGURIDAD TE GUSTARÍA QUE APLIQUE?"
+        android:textAlignment="center"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@id/text_title_security"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"/>
+
+    <Button
+        android:id="@+id/button_maxima"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="MÁXIMA"
+        app:layout_constraintTop_toBottomOf="@id/text_security_question"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/info_maxima"
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="8dp"/>
+
+    <ImageView
+        android:id="@+id/info_maxima"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@android:drawable/ic_menu_help"
+        app:layout_constraintTop_toTopOf="@id/button_maxima"
+        app:layout_constraintBottom_toBottomOf="@id/button_maxima"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginEnd="32dp"/>
+
+    <Button
+        android:id="@+id/button_moderada"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="MODERADA"
+        app:layout_constraintTop_toBottomOf="@id/button_maxima"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/info_moderada"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="8dp"/>
+
+    <ImageView
+        android:id="@+id/info_moderada"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@android:drawable/ic_menu_help"
+        app:layout_constraintTop_toTopOf="@id/button_moderada"
+        app:layout_constraintBottom_toBottomOf="@id/button_moderada"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginEnd="32dp"/>
+
+    <Button
+        android:id="@+id/button_autonomia"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="AUTONOMÍA"
+        app:layout_constraintTop_toBottomOf="@id/button_moderada"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/info_autonomia"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="8dp"/>
+
+    <ImageView
+        android:id="@+id/info_autonomia"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@android:drawable/ic_menu_help"
+        app:layout_constraintTop_toTopOf="@id/button_autonomia"
+        app:layout_constraintBottom_toBottomOf="@id/button_autonomia"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginEnd="32dp"/>
+
+    <ImageView
+        android:id="@+id/image_shield"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@android:drawable/ic_secure"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginBottom="32dp"
+        android:layout_marginStart="32dp"/>
+
+    <Button
+        android:id="@+id/button_next_security"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SIGUIENTE"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="32dp"
+        android:layout_marginEnd="32dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
